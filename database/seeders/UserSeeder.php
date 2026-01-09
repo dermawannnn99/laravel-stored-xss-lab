@@ -25,5 +25,11 @@ class UserSeeder extends Seeder
             "email" => "beyonce@gmail.com",
             "password" => Hash::make("12345678")
         ])->assignRole("admin");
+
+        User::create([
+            "name" => "Dermawan",
+            "email" => "rizkydermawan12345@gmail.com",
+            "password" => Hash::make("12345678")
+        ]);
     }
 }
